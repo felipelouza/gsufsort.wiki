@@ -1,11 +1,12 @@
+## _quality score (QS) sequences_
 
-### _quality score (QS) sequences_
+**_gsufsort_** can also output (command ``--qs``) the _Quality Scores_ (QS) permuted according to the BWT symbols:
 
-* **_gsufsort_** can also output (command ``--qs``) the _Quality Scores_ (QS) permuted according to the BWT symbols:
+This option is valid only for ``.fastq`` or ``.fq`` files.
 
-* This option is valid only for ``.fastq`` or ``.fq`` files.
+### Running example
 
-For example, given the first DNA read in ``dataset/reads.fastq``:
+Given the first DNA read in ``dataset/reads.fastq``:
 
 ```sh
 head -4 dataset/reads.fastq 
