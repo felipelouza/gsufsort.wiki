@@ -1,6 +1,3 @@
-
-## additional features 
-
 ### _Multiple files_
 
 * **_gsufsort_** supports multiple files in directory INPUT (command ``--dir``):
