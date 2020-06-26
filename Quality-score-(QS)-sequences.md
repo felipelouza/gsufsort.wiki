@@ -1,4 +1,4 @@
-## _quality score (QS) sequences_
+### _quality score (QS) sequences_
 
 **_gsufsort_** can also output (command ``--qs``) the _Quality Scores_ (QS) permuted according to the BWT symbols:
 
