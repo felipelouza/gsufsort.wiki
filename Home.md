@@ -1,4 +1,4 @@
-Additional features:
+## Additional features:
 
 * [Invert BWT](https://github.com/felipelouza/gsufsort/wiki/Invert-BWT)
 * [Multiple files](https://github.com/felipelouza/gsufsort/wiki/Multiple-Files)
