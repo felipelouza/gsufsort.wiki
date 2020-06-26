@@ -1,1 +1,6 @@
-Welcome to the gsufsort wiki!
+Additional features:
+
+* [Invert BWT](https://github.com/felipelouza/gsufsort/wiki/Invert-BWT)
+* [Multiple files](https://github.com/felipelouza/gsufsort/wiki/Multiple-Files)
+* [QS sequences](https://github.com/felipelouza/gsufsort/wiki/Quality-score-(QS)-sequences)
+
