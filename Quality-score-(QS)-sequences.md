@@ -4,7 +4,7 @@
 
 This option is valid only for ``.fastq`` or ``.fq`` files.
 
-### Running example
+#### Running example
 
 Given the first DNA read in ``dataset/reads.fastq``:
 
